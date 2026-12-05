@@ -34,5 +34,11 @@ class Issue11ProofRunLogTest(unittest.TestCase):
         self.assertIn("issue 11", lines)
 
 
+class Issue13ProofRunLogTest(unittest.TestCase):
+    def test_log_holds_issue_13_line(self) -> None:
+        lines = LOG.read_text(encoding="utf-8").splitlines()
+        self.assertIn("issue 13", lines)
+
+
 if __name__ == "__main__":
     unittest.main()
