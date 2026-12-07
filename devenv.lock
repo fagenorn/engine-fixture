@@ -1,0 +1,27 @@
+{
+  "nodes": {
+    "agent-platform": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796648402,
+        "narHash": "sha256-9oa+GrUS5VlmPjbvDHgLsXhIGtIMGO+tKqqyTQZpRaA=",
+        "owner": "fagenorn",
+        "repo": "nix-config",
+        "rev": "ec2dd80c8d60f768e6f43e52dcdebf68074c614c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "fagenorn",
+        "repo": "nix-config",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "agent-platform": "agent-platform"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

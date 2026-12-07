@@ -1,0 +1,4 @@
+inputs:
+  agent-platform:
+    url: github:fagenorn/nix-config
+    flake: false
