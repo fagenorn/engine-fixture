@@ -3,11 +3,11 @@
     "agent-platform": {
       "flake": false,
       "locked": {
-        "lastModified": 1797466964,
-        "narHash": "sha256-wjX0V4MEa91+NyVrjDxsgRQgL8hrhDHWSo/4bwzEf2w=",
+        "lastModified": 1797579380,
+        "narHash": "sha256-uW9/3iIXUpNghETjrj3LQMy0WErMMqViD9PmelboUbQ=",
         "owner": "fagenorn",
         "repo": "nix-config",
-        "rev": "66dda1675a1c050e0f30e793cb0f023262e27b3b",
+        "rev": "3252b4f6950e223935bb591dceceee204b95d550",
         "type": "github"
       },
       "original": {
